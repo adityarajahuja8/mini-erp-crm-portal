@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Roboto+Slab:wght@400;600;700;800&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #f3efe4;
+    color: #1b1c19;
+    font-family: 'IBM Plex Sans', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@utility btn {
+  @apply inline-flex items-center gap-2 px-3.5 py-2 rounded-sm font-semibold text-xs tracking-wider uppercase transition-all duration-150 border disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer;
+}
+
+@utility btn-primary {
+  @apply inline-flex items-center gap-2 px-4 py-2 rounded-sm font-bold text-xs tracking-wider uppercase bg-[#1b2430] hover:bg-[#050e1a] text-white border border-[#1b2430] shadow-sm;
+}
+
+@utility btn-amber {
+  @apply inline-flex items-center gap-2 px-4 py-2 rounded-sm font-bold text-xs tracking-wider uppercase bg-[#e8a33d] hover:bg-[#d4912c] text-[#1b2430] border border-[#d4912c] shadow-sm;
+}
+
+@utility btn-secondary {
+  @apply inline-flex items-center gap-2 px-3.5 py-2 rounded-sm font-bold text-xs tracking-wider uppercase bg-white hover:bg-[#eae8e3] text-[#1b2430] border border-[#a8a69f];
+}
+
+@utility btn-danger {
+  @apply inline-flex items-center gap-2 px-3.5 py-2 rounded-sm font-bold text-xs tracking-wider uppercase bg-[#ba1a1a] hover:bg-[#93000a] text-white border border-[#ba1a1a];
+}
+
+@utility btn-ghost {
+  @apply inline-flex items-center gap-2 px-3 py-1.5 rounded-sm font-semibold text-xs text-[#44474c] hover:text-[#1b2430] hover:bg-[#e4e2dd];
+}
+
+@utility btn-success {
+  @apply inline-flex items-center gap-2 px-3.5 py-2 rounded-sm font-bold text-xs tracking-wider uppercase bg-[#1e6b37] hover:bg-[#144d26] text-white border border-[#1e6b37];
+}
+
+@utility card {
+  @apply bg-white border border-[#c5c6cc] rounded-sm p-4 shadow-xs;
+}
+
+@utility input {
+  @apply w-full bg-white border border-[#a8a69f] rounded-sm px-3 py-2 text-sm text-[#1b2430] placeholder-[#75777c] caret-[#1b2430] focus:outline-none focus:border-[#d4912c] focus:ring-2 focus:ring-[#e8a33d]/40 transition font-sans font-medium;
+}
+
+@utility label {
+  @apply block text-xs font-bold text-[#1b2430] uppercase tracking-wider mb-1.5 font-mono;
+}
+
+/* Rubber Stamp Badges */
+@utility badge {
+  @apply inline-flex items-center px-2 py-0.5 rounded-sm text-[11px] font-bold font-mono uppercase tracking-widest border;
+}
+
+@utility badge-green {
+  @apply inline-flex items-center px-2 py-0.5 rounded-sm text-[11px] font-bold font-mono uppercase tracking-widest border border-[#1e6b37] text-[#1e6b37] bg-[#1e6b37]/10;
+}
+
+@utility badge-yellow {
+  @apply inline-flex items-center px-2 py-0.5 rounded-sm text-[11px] font-bold font-mono uppercase tracking-widest border border-[#bc7e17] text-[#bc7e17] bg-[#bc7e17]/15;
+}
+
+@utility badge-red {
+  @apply inline-flex items-center px-2 py-0.5 rounded-sm text-[11px] font-bold font-mono uppercase tracking-widest border border-[#ba1a1a] text-[#ba1a1a] bg-[#ba1a1a]/10;
+}
+
+@utility badge-blue {
+  @apply inline-flex items-center px-2 py-0.5 rounded-sm text-[11px] font-bold font-mono uppercase tracking-widest border border-[#1b2430] text-[#1b2430] bg-[#1b2430]/10;
+}
+
+@utility badge-slate {
+  @apply inline-flex items-center px-2 py-0.5 rounded-sm text-[11px] font-bold font-mono uppercase tracking-widest border border-[#75777c] text-[#75777c] bg-[#75777c]/15;
+}
+
+@utility table-wrap {
+  @apply w-full overflow-x-auto border border-[#c5c6cc] bg-white rounded-sm;
+}
+
+@utility table {
+  @apply w-full text-sm text-left border-collapse;
+}
+
+@utility th {
+  @apply px-3.5 py-2.5 bg-[#eae8e3] text-left text-[11px] font-bold text-[#1b2430] uppercase tracking-wider font-mono border-b border-[#c5c6cc];
+}
+
+@utility td {
+  @apply px-3.5 py-2.5 text-[#1b1c19] border-b border-[#e4e2dd] font-sans;
+}
+
+@utility tr {
+  @apply hover:bg-[#f5f3ee] transition-colors;
+}
+
+@utility font-headline {
+  font-family: 'Roboto Slab', serif;
+}
+
+@utility font-mono-data {
+  font-family: 'IBM Plex Mono', monospace;
+}
